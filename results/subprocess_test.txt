@@ -1,0 +1,7 @@
+[subproc] workspace: /tmp/bl-subproc-utgdi24i
+[subproc] AB kill phase: sigkills=9/10; A frontier=48 (of cut_a=48, 12 segments)
+[subproc] takeover gate open after drain gen 0; sigkills=9
+[subproc] in-process verify ok: True {"a_records": 83, "b_segments": 24, "ab_segments": 12, "ba_forward_entries": 35, "audit_records": 179, "idempotent_hits": 0, "fence_rejections": 6, "crashes": 33}
+[subproc] `cli verify` rc = 0
+[subproc] PASS: 33 real SIGKILLs across bridge generations; fence rejections=6; artifacts at /tmp/bl-subproc-utgdi24i
+SUBPROC_EXIT=0

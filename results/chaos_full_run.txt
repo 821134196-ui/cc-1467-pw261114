@@ -1,0 +1,32 @@
+=== crash-point matrix: 14 forced windows (prob=0) ===
+  [PASS] a.append_fsync           crashes=2 fence=9 1.54s
+  [PASS] a.ack_saved              crashes=2 fence=7 1.77s
+  [PASS] b.segment_fsync          crashes=2 fence=9 1.74s
+  [PASS] b.ack_saved              crashes=2 fence=7 1.01s
+  [PASS] ab.after_seal            crashes=2 fence=10 1.7s
+  [PASS] ab.b_after_put           crashes=2 fence=9 1.51s
+  [PASS] ab.journal_published     crashes=2 fence=8 1.59s
+  [PASS] ab.a_ack                 crashes=2 fence=11 2.22s
+  [PASS] ab.done                  crashes=2 fence=9 2.18s
+  [PASS] ba.after_start           crashes=2 fence=11 1.84s
+  [PASS] ba.a_append              crashes=2 fence=9 1.96s
+  [PASS] ba.journal_published     crashes=2 fence=7 0.97s
+  [PASS] ba.b_after_ack           crashes=2 fence=10 2.17s
+  [PASS] ba.done                  crashes=2 fence=9 2.2s
+=== randomized seeded campaigns: 60 seeds ===
+  [PASS] seed   0 crashes=11 fence=10 msgs=59 2.85s
+  [PASS] seed   1 crashes=10 fence=13 msgs=96 3.23s
+  [PASS] seed   2 crashes=24 fence=13 msgs=41 3.31s
+  [PASS] seed   3 crashes=20 fence=10 msgs=84 3.58s
+  [PASS] seed   4 crashes=54 fence= 8 msgs=107 6.2s
+  [PASS] seed  10 crashes=61 fence= 8 msgs=73 9.15s
+  [PASS] seed  20 crashes=47 fence=15 msgs=78 7.23s
+  [PASS] seed  30 crashes=20 fence=10 msgs=73 4.73s
+  [PASS] seed  40 crashes=49 fence=10 msgs=72 6.69s
+  [PASS] seed  50 crashes=19 fence=11 msgs=55 2.98s
+  total injected crashes across seeds: 1649; min per seed: 5
+
+wrote /workspace/results/chaos_report.json
+scenarios: matrix=14 seeds=60; failures=0
+ALL CHAOS SCENARIOS PASS: no ring loops, no loss, no unexplained duplicates
+CHAOS_EXIT=0

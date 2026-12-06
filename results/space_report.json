@@ -1,0 +1,298 @@
+{
+  "configs": [
+    {
+      "policy": "latency",
+      "k_max_entries": 1,
+      "n_messages": 800,
+      "payload_bytes_each": 128,
+      "n_segments": 800,
+      "actual_max_segment_members": 1,
+      "footprint_bytes": {
+        "a_entries_log": 154184,
+        "a_acks_state": 7111,
+        "b_segments_log": 325276,
+        "b_acks_state": 0,
+        "bridge_journal": 499804,
+        "bridge_lease": 147,
+        "control": 241,
+        "audit": 352753,
+        "locks_and_other": 0,
+        "total": 1339516
+      },
+      "bytes_per_message_total": 1674.39,
+      "bytes_per_message_excl_audit": 1233.45,
+      "a_log_avg_record_bytes": 191,
+      "b_segment_avg_record_bytes": 405,
+      "b_segment_max_record_bytes": 406,
+      "journal_avg_event_bytes": 155,
+      "journal_seal_event_avg_bytes": 265,
+      "journal_seal_event_max_bytes": 267,
+      "payload_duplicated_bytes_in_B": 102400,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 128,
+        "max_segment_record_line_bytes": 406,
+        "seal_row_max_bytes": 267,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 128"
+      },
+      "steps": 801,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 2,
+      "n_messages": 800,
+      "payload_bytes_each": 128,
+      "n_segments": 400,
+      "actual_max_segment_members": 2,
+      "footprint_bytes": {
+        "a_entries_log": 154184,
+        "a_acks_state": 7111,
+        "b_segments_log": 246476,
+        "b_acks_state": 0,
+        "bridge_journal": 272321,
+        "bridge_lease": 147,
+        "control": 240,
+        "audit": 288753,
+        "locks_and_other": 0,
+        "total": 969232
+      },
+      "bytes_per_message_total": 1211.54,
+      "bytes_per_message_excl_audit": 850.6,
+      "a_log_avg_record_bytes": 191,
+      "b_segment_avg_record_bytes": 615,
+      "b_segment_max_record_bytes": 616,
+      "journal_avg_event_bytes": 169,
+      "journal_seal_event_avg_bytes": 319,
+      "journal_seal_event_max_bytes": 321,
+      "payload_duplicated_bytes_in_B": 102400,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 256,
+        "max_segment_record_line_bytes": 616,
+        "seal_row_max_bytes": 321,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 256"
+      },
+      "steps": 401,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 8,
+      "n_messages": 800,
+      "payload_bytes_each": 128,
+      "n_segments": 100,
+      "actual_max_segment_members": 8,
+      "footprint_bytes": {
+        "a_entries_log": 154184,
+        "a_acks_state": 7111,
+        "b_segments_log": 187376,
+        "b_acks_state": 0,
+        "bridge_journal": 103526,
+        "bridge_lease": 146,
+        "control": 240,
+        "audit": 240853,
+        "locks_and_other": 0,
+        "total": 693436
+      },
+      "bytes_per_message_total": 866.79,
+      "bytes_per_message_excl_audit": 565.73,
+      "a_log_avg_record_bytes": 191,
+      "b_segment_avg_record_bytes": 1872,
+      "b_segment_max_record_bytes": 1876,
+      "journal_avg_event_bytes": 257,
+      "journal_seal_event_avg_bytes": 653,
+      "journal_seal_event_max_bytes": 656,
+      "payload_duplicated_bytes_in_B": 102400,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 1024,
+        "max_segment_record_line_bytes": 1876,
+        "seal_row_max_bytes": 656,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 1024"
+      },
+      "steps": 101,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 32,
+      "n_messages": 800,
+      "payload_bytes_each": 128,
+      "n_segments": 25,
+      "actual_max_segment_members": 32,
+      "footprint_bytes": {
+        "a_entries_log": 154184,
+        "a_acks_state": 7111,
+        "b_segments_log": 172675,
+        "b_acks_state": 0,
+        "bridge_journal": 61573,
+        "bridge_lease": 146,
+        "control": 241,
+        "audit": 228877,
+        "locks_and_other": 0,
+        "total": 624807
+      },
+      "bytes_per_message_total": 781.01,
+      "bytes_per_message_excl_audit": 494.91,
+      "a_log_avg_record_bytes": 191,
+      "b_segment_avg_record_bytes": 6906,
+      "b_segment_max_record_bytes": 6915,
+      "journal_avg_event_bytes": 614,
+      "journal_seal_event_avg_bytes": 1990,
+      "journal_seal_event_max_bytes": 2000,
+      "payload_duplicated_bytes_in_B": 102400,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 4096,
+        "max_segment_record_line_bytes": 6915,
+        "seal_row_max_bytes": 2000,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 4096"
+      },
+      "steps": 26,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 128,
+      "n_messages": 800,
+      "payload_bytes_each": 128,
+      "n_segments": 7,
+      "actual_max_segment_members": 128,
+      "footprint_bytes": {
+        "a_entries_log": 154184,
+        "a_acks_state": 7111,
+        "b_segments_log": 169149,
+        "b_acks_state": 0,
+        "bridge_journal": 51562,
+        "bridge_lease": 147,
+        "control": 241,
+        "audit": 225993,
+        "locks_and_other": 0,
+        "total": 608387
+      },
+      "bytes_per_message_total": 760.48,
+      "bytes_per_message_excl_audit": 477.99,
+      "a_log_avg_record_bytes": 191,
+      "b_segment_avg_record_bytes": 24163,
+      "b_segment_max_record_bytes": 27074,
+      "journal_avg_event_bytes": 1840,
+      "journal_seal_event_avg_bytes": 6577,
+      "journal_seal_event_max_bytes": 7377,
+      "payload_duplicated_bytes_in_B": 102400,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 16384,
+        "max_segment_record_line_bytes": 27074,
+        "seal_row_max_bytes": 7377,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 16384"
+      },
+      "steps": 8,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 16,
+      "n_messages": 400,
+      "payload_bytes_each": 64,
+      "n_segments": 25,
+      "actual_max_segment_members": 16,
+      "footprint_bytes": {
+        "a_entries_log": 51384,
+        "a_acks_state": 3511,
+        "b_segments_log": 63075,
+        "b_acks_state": 0,
+        "bridge_journal": 37568,
+        "bridge_lease": 147,
+        "control": 241,
+        "audit": 115451,
+        "locks_and_other": 0,
+        "total": 271377
+      },
+      "bytes_per_message_total": 678.44,
+      "bytes_per_message_excl_audit": 389.81,
+      "a_log_avg_record_bytes": 127,
+      "b_segment_avg_record_bytes": 2522,
+      "b_segment_max_record_bytes": 2531,
+      "journal_avg_event_bytes": 374,
+      "journal_seal_event_avg_bytes": 1094,
+      "journal_seal_event_max_bytes": 1104,
+      "payload_duplicated_bytes_in_B": 25600,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 1024,
+        "max_segment_record_line_bytes": 2531,
+        "seal_row_max_bytes": 1104,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 1024"
+      },
+      "steps": 26,
+      "root": null
+    },
+    {
+      "policy": "batch",
+      "k_max_entries": 16,
+      "n_messages": 400,
+      "payload_bytes_each": 1024,
+      "n_segments": 25,
+      "actual_max_segment_members": 16,
+      "footprint_bytes": {
+        "a_entries_log": 435384,
+        "a_acks_state": 3511,
+        "b_segments_log": 447075,
+        "b_acks_state": 0,
+        "bridge_journal": 37567,
+        "bridge_lease": 147,
+        "control": 240,
+        "audit": 116276,
+        "locks_and_other": 0,
+        "total": 1040200
+      },
+      "bytes_per_message_total": 2600.5,
+      "bytes_per_message_excl_audit": 2309.81,
+      "a_log_avg_record_bytes": 1087,
+      "b_segment_avg_record_bytes": 17882,
+      "b_segment_max_record_bytes": 17891,
+      "journal_avg_event_bytes": 374,
+      "journal_seal_event_avg_bytes": 1094,
+      "journal_seal_event_max_bytes": 1104,
+      "payload_duplicated_bytes_in_B": 409600,
+      "recovery_unit": {
+        "max_segment_payload_bytes": 16384,
+        "max_segment_record_line_bytes": 17891,
+        "seal_row_max_bytes": 1104,
+        "note": "The sequential bridge has at most ONE sealed-but-unconfirmed segment at a crash; recovery re-publishes that whole segment idempotently."
+      },
+      "recovery_backlog_formula": {
+        "R_unconfirmed_segments": "R",
+        "bytes_to_replay": "R * (K*P + seg_record_frame + seal_row_bytes)",
+        "peak_accumulation_buffer_bytes": "K*P = 16384"
+      },
+      "steps": 26,
+      "root": null
+    }
+  ]
+}

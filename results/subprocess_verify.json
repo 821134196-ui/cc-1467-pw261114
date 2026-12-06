@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "loss_AB_messages_delivered_to_B",
+      "ok": true,
+      "detail": {
+        "ab_messages": 48,
+        "missing": [],
+        "wrong": []
+      }
+    },
+    {
+      "name": "loss_BA_messages_delivered_to_A",
+      "ok": true,
+      "detail": {
+        "ba_messages": 35,
+        "missing": [],
+        "wrong": []
+      }
+    },
+    {
+      "name": "universe_A_exact",
+      "ok": true,
+      "detail": {
+        "extra": [],
+        "missing": [],
+        "dup_msg_ids": []
+      }
+    },
+    {
+      "name": "universe_B_exact_and_unique_members",
+      "ok": true,
+      "detail": {
+        "extra": [],
+        "missing": [],
+        "duplicate_members": {}
+      }
+    },
+    {
+      "name": "no_route_leak_no_ring",
+      "ok": true,
+      "detail": {
+        "map_issues": []
+      }
+    },
+    {
+      "name": "origin_pinned_segment_routing",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "AB_source_ack_frontier_at_tail",
+      "ok": true,
+      "detail": {
+        "frontier": 48,
+        "ab_messages": 48
+      }
+    },
+    {
+      "name": "BA_segment_ack_frontier_at_tail",
+      "ok": true,
+      "detail": {
+        "frontier": 24,
+        "b_tail": 24
+      }
+    },
+    {
+      "name": "AB_journal_equals_recompute",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "checked_rows": 12,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "BA_journal_all_segments_done",
+      "ok": true,
+      "detail": {
+        "done_segs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "b_tail": 24,
+        "rows": 24
+      }
+    },
+    {
+      "name": "all_idempotent_hits_explained_by_prior_attempt_or_crash",
+      "ok": true,
+      "detail": {
+        "idempotent_hits": 0,
+        "crash_explained": 0,
+        "crash_points": [
+          "a.ack_saved",
+          "a.append_fsync",
+          "b.ack_saved",
+          "b.segment_fsync"
+        ],
+        "unexplained": []
+      }
+    },
+    {
+      "name": "stale_generation_fenced",
+      "ok": true,
+      "detail": {
+        "fence_rejections_reported": 6,
+        "audit_fenced_records": 0
+      }
+    }
+  ],
+  "counts": {
+    "a_records": 83,
+    "b_segments": 24,
+    "ab_segments": 12,
+    "ba_forward_entries": 35,
+    "audit_records": 179,
+    "idempotent_hits": 0,
+    "fence_rejections": 6,
+    "crashes": 33
+  },
+  "map_issues": []
+}
